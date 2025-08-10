@@ -1,0 +1,15 @@
+,precision,recall,f1-score,support
+animal fish,0.17124542124542125,1.0,0.292415949960907,187.0
+animal fish bass,0.0,0.0,0.0,10.0
+fish sea_food black_sea_sprat,0.0,0.0,0.0,105.0
+fish sea_food gilt_head_bream,0.0,0.0,0.0,94.0
+fish sea_food hourse_mackerel,0.0,0.0,0.0,97.0
+fish sea_food red_mullet,0.0,0.0,0.0,90.0
+fish sea_food red_sea_bream,0.0,0.0,0.0,113.0
+fish sea_food sea_bass,0.0,0.0,0.0,97.0
+fish sea_food shrimp,0.0,0.0,0.0,100.0
+fish sea_food striped_red_mullet,0.0,0.0,0.0,101.0
+fish sea_food trout,0.0,0.0,0.0,98.0
+accuracy,0.17124542124542125,0.17124542124542125,0.17124542124542125,0.17124542124542125
+macro avg,0.015567765567765568,0.09090909090909091,0.02658326817826427,1092.0
+weighted avg,0.02932499429752177,0.17124542124542125,0.050074892529935536,1092.0

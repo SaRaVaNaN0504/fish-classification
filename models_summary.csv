@@ -1,0 +1,6 @@
+model,val_acc,path
+fish_custom_cnn,0.8626373410224915,/kaggle/working/models/fish_custom_cnn.h5
+fish_vgg16,0.7344322204589844,/kaggle/working/models/fish_vgg16.h5
+fish_resnet50,0.19688645005226135,/kaggle/working/models/fish_resnet50.h5
+fish_mobilenetv2,0.971611738204956,/kaggle/working/models/fish_mobilenetv2.h5
+fish_efficientnetb0,0.17124542593955994,/kaggle/working/models/fish_efficientnetb0.h5
