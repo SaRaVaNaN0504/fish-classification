@@ -10,7 +10,8 @@ Multiple CNN-based architectures were trained, compared, and evaluated for accur
 Fish identification is crucial in biodiversity research, fisheries management, and environmental monitoring.  
 Manual classification is **time-consuming** and **prone to human error**.
 
-**Goal:**  
+**Goal:**
+
 Build an automated image classification system that can accurately classify fish species from images using Convolutional Neural Networks (CNNs).
 
 ---
