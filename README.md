@@ -119,7 +119,7 @@ The dataset contains labeled fish images across multiple species.
 
 1. **Clone this repo:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/fish-classification.git
+   git clone https://github.com/SaRaVaNaN0504/fish-classification.git
    cd fish-classification
 
 2. **Install dependencies:**
@@ -136,4 +136,11 @@ The dataset contains labeled fish images across multiple species.
 #### Try Ensemble Learning for better accuracy
 
 #### Deploy model as a web app using Streamlit or Flask
+
+---
+
+
+#### Author: Saravanan
+#### Contact: saro.05.11.04@gmail.com
+#### GitHub: https://github.com/SaRaVaNaN0504/
 
